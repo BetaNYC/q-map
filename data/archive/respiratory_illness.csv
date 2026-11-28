@@ -47,3 +47,5 @@ date,metric,value,first_seen
 2026-11-07,Respiratory illness visits,11.4,2026-11-14
 2026-11-14,Respiratory illness hospitalizations,8.43,2026-11-21
 2026-11-14,Respiratory illness visits,11.78,2026-11-21
+2026-11-21,Respiratory illness hospitalizations,8.89,2026-11-28
+2026-11-21,Respiratory illness visits,12.77,2026-11-28
