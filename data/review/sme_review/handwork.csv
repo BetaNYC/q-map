@@ -1,0 +1,127 @@
+resource_id,name,district,category,decision,new_category,note,action
+facdb:41504dd6aab8bb62c2793edc197abe13,FDNY Battalion 49/Engine 312,Q01,Emergency services,Fix details,,Name formatting,fix details
+facdb:71746057b0510c36e50626722ffdc6ab,FDNY Engine 260,Q01,Emergency services,Fix details,,Name formatting,fix details
+facdb:8bad35c6db780c1fe1f38a02ff61cee3,FDNY Engine 262,Q01,Emergency services,Fix details,,Name formatting,fix details
+facdb:5a8e55e37b99a27ca547b174d57b6dfe,FDNY Engine 263/LADDER 117,Q01,Emergency services,Fix details,,Name formatting,fix details
+facdb:549ea62d3f47176c5e1d5ad2c9eeb805,FDNY Ladder 116,Q01,Emergency services,Fix details,,Name formatting,fix details
+facdb:223931155e6ebadfc87613a51b35a768,NYPD 108th Precinct Police Station,Q02,Emergency services,Fix details,,Name formatting,fix details
+facdb:fd859fb8b4fb03cf9e814114b8c8dead,FDNY Battalion 45/ENGINE 259/LADDER 128,Q02,Emergency services,Fix details,,Name formatting,fix details
+facdb:427e0354bfb4b3fbc028f58719a377b6,FDNY Engine 258/LADDER 115,Q02,Emergency services,Fix details,,Name formatting,fix details
+facdb:097d6a25dfc3ab84346c05e27d7a6eaa,FDNY Engine 292/RESCUE 4,Q02,Emergency services,Fix details,,Name formatting,fix details
+facdb:af414c716bf05706a8acd043f3a25bd7,FDNY Engine 325/LADDER 163,Q02,Emergency services,Fix details,,Name formatting,fix details
+facdb:42d05d0eac3c07b3db31b34e48f8a99b,NYC Fire Dept Technical Services,Q02,Government offices,Fix details,,Name formatting,fix details
+facdb:7690b28cbf9c394050760288755a2ea1,NYC Dept of Transportation Technical Services,Q02,Government offices,Fix details,,Name formatting,fix details
+facdb:71faa41ac8239db413b5c712bd708822,FDNY Engine 307/LADDER 154,Q03,Emergency services,Fix details,,Name formatting,fix details
+facdb:c8658deac14fa47eb034e7c9e33c8c1b,FDNY Engine 316,Q03,Emergency services,Fix details,,Name formatting,fix details
+facdb:191a29c1b86645a2dfb153293489ca4c,Community Board Offices,Q03,Government offices,Fix details,,Name formatting,fix details
+facdb:d4d76c0d5c341841b166662845dce352,FDNY Battalion 46/ENGINE 287/LADDER 136,Q04,Emergency services,Fix details,,Name formatting,fix details
+facdb:9c39361be9407f7a88db1863f8abd8ad,FDNY Division 14/ENGINE 324,Q04,Emergency services,Fix details,,Name formatting,fix details
+facdb:a5392b593d3eccbc29ea85a97b34db73,FDNY Engine 289/LADDER 138,Q04,Emergency services,Fix details,,Name formatting,fix details
+facdb:c3c00127627077ffebc418995eabcf70,Community Board 4 Offices,Q04,Government offices,Fix details,,Name formatting,fix details
+facdb:cc959d00e9f71fc48eae94fc133521e1,FDNY Engine 286/LADDER 135,Q05,Emergency services,Fix details,,Name formatting,fix details
+facdb:e6ee4c7c4c19ba504668f9dad193dd3d,FDNY Engine 291/LADDER 140,Q05,Emergency services,Fix details,,Name formatting,fix details
+facdb:f9730d2672e1a3f4212f39e58687ea03,FDNY Engine 319,Q05,Emergency services,Fix details,,Name formatting,fix details
+facdb:fa6e35c24cc733523dcd393991ba5147,FDNY Squad 288,Q05,Emergency services,Fix details,,Name formatting,fix details
+facdb:e2bd8db85740f3ec56408a245f8647a4,Community Board 5 Offices,Q05,Government offices,Fix details,,Name formatting,fix details
+facdb:0c02c2c5ff680e99d504ceab9d13f790,FDNY Engine 305/LADDER 151,Q06,Emergency services,Fix details,,Name formatting,fix details
+facdb:7b420b0d14d41eb057dac612d746d916,NYPD Offices,Q06,Government offices,Fix details,,Name formatting,fix details
+facdb:cd8f3ff8891f4a573c7fde55cbe4170b,Community Board 6 Offices,Q06,Government offices,Fix details,,Name formatting,fix details
+facdb:fe4eac19ed5646ed3c3b57a6a83733d7,NYPD Offices,Q06,Government offices,Fix details,,Name formatting,fix details
+facdb:d1dfa48acf7cb144f445a58bb1d449fd,The Shield Institute,Q07,Disability and access,Fix details,,Name formatting,fix details
+facdb:a05f1518d9ddeb11ea1b6c31db76a468,FDNY Battalion 52/ENGINE 274,Q07,Emergency services,Fix details,,Name formatting,fix details
+facdb:b80bea7c4b20e7ee3333c419fddeb454,FDNY Engine 273/LADDER 129,Q07,Emergency services,Fix details,,Name formatting,fix details
+facdb:e86dabb7530faa7d46c868e8565bf5ec,FDNY Engine 295/LADDER 144,Q07,Emergency services,Fix details,,Name formatting,fix details
+facdb:98a2d92a9d010b3ebc493069e4cad029,FDNY Engine 297/LADDER 130,Q07,Emergency services,Fix details,,Name formatting,fix details
+facdb:8105f94bdb11da27b78668cf560479d5,FDNY Queens Borough Command,Q07,Emergency services,Fix details,,Name formatting,fix details
+facdb:af2ac14ec2677c6723953fb6d81194a3,Offices for Queens Community School District 25,Q07,Government offices,Fix details,,Name formatting,fix details
+facdb:8ac75a25946b793d6fc914449bdc3207,Community Board 7 Offices,Q07,Government offices,Fix details,,Name formatting,fix details
+facdb:b07deed5efe1aef2a9f38bc4892cd72a,NYPD Offices,Q07,Government offices,Fix details,,Name formatting,fix details
+facdb:8bbc4d2cfda6c8982b707f8f5c538aaf,NYC Board of Education PS-255Q,Q08,Disability and access,Fix details,,Name formatting,fix details
+facdb:3da742fbf0bed1607f5fd7a6398dcd38,FDNY Engine 299/LADDER 152,Q08,Emergency services,Fix details,,Name formatting,fix details
+facdb:f5c9e5346f48d61c7eb76220647e40fd,FDNY Engine 315/LADDER 125,Q08,Emergency services,Fix details,,Name formatting,fix details
+facdb:444363fde69fa7be75ac177c04153453,Community Board 8 Offices,Q08,Government offices,Fix details,,Name formatting,fix details
+facdb:8c1c8c8a3c90e4998477606c5e4cbc62,FDNY Division 13/SQUAD 270,Q09,Emergency services,Fix details,,Name formatting,fix details
+facdb:c187b21a7e181222a611c2e2c2c96436,FDNY Engine 293,Q09,Emergency services,Fix details,,Name formatting,fix details
+facdb:c5c8f482194a3c0b27a4c93183ea26ab,FDNY Engine 294/LADDER 143,Q09,Emergency services,Fix details,,Name formatting,fix details
+facdb:7950bf7ef7dc61e0ae8601e26e6430e5,Queens District Attorney Office Building,Q09,Government offices,Fix details,,Name formatting,fix details
+facdb:eb26a040daf9b882557c71e875e9e002,School District 27 Offices,Q09,Government offices,Fix details,,Name formatting,fix details
+qnpd:outreach-development-corporation-outreach,Outreach Development Corporation,Q09,Health care,Fix details,,Name formatting,fix details
+facdb:3401bddfe5a2b3b05ee42dcf10fe505a,FDNY Battalion 51/ENGINE 308,Q10,Emergency services,Fix details,,Name formatting,fix details
+facdb:2d49bfae4a0bc59eb6d329d932f7b2e2,FDNY Engine 285/LADDER 142,Q10,Emergency services,Fix details,,Name formatting,fix details
+facdb:e34d54610c615c4d903b47880f401890,FDNY Engine 331/LADDER 173,Q10,Emergency services,Fix details,,Name formatting,fix details
+facdb:16ff673207c4150777ce56995c3529a3,Community Board 10 Offices,Q10,Government offices,Fix details,,Name formatting,fix details
+facdb:adf2266a30847fc2d14cb16f7ca2ac5c,Quality Services for the Autism Community Inc,Q11,Disability and access,Fix details,,Name formatting,fix details
+facdb:d68cee551f4b0eb3dea1a43c4e5fe7a9,FDNY Battalion 53/ENGINE 326/LADDER 160,Q11,Emergency services,Fix details,,Name formatting,fix details
+facdb:e515f80ff5af128aa5622122b97158ba,FDNY Engine 306,Q11,Emergency services,Fix details,,Name formatting,fix details
+facdb:33143bdfe3a5b832aec9dca031180e3d,FDNY Engine 313/LADDER 164,Q11,Emergency services,Fix details,,Name formatting,fix details
+facdb:37018fad16ee556e2a3a7f063a0ffc25,FDNY Engine 320/LADDER 167,Q11,Emergency services,Fix details,,Name formatting,fix details
+facdb:d0be5b24db5b1c133824d2a03646e38a,Community Board 11 Offices,Q11,Government offices,Fix details,,Name formatting,fix details
+facdb:dcbacdea94f7a77a0719374c07b00a32,Iri: Innovative Resources for Independence Inc.,Q12,Disability and access,Fix details,,Name formatting,fix details
+facdb:8c2e3506720c5a80719b3d1eb41c6782,FDNY Battalion 50/ENGINE 298/LADDER 127,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:587a332d892524bf2d55c17354554466,FDNY Battalion 54/ENGINE 317/LADDER 165,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:23b4c4db5cc948099e06a368473e2edd,FDNY Engine 275/LADDER 133,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:0fb05940d2d4df5db1b0b218bbc27a7c,FDNY Engine 301/LADDER 150,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:fde37399cb34d322efe6690c19bc64c3,FDNY Engine 302/LADDER 155,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:3521fa0923954145c3b8fb6d56687a9a,FDNY Engine 303/LADDER 126,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:74ea7cd65b2e0d4781f909778eb5e294,NYPD 113th Precinct Station House,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:da2672dff6dbfc4c63382423c7c916e2,NYPD Police Laboratory,Q12,Emergency services,Fix details,,Name formatting,fix details
+facdb:7ea4b9454813546a72b6e27abdbad9d1,Community Board 12 Offices,Q12,Government offices,Fix details,,Name formatting,fix details
+facdb:a616dd60f5f12999732d36850e4e380f,Mayor's Office,Q12,Government offices,Fix details,,Name formatting,fix details
+facdb:055c833446fd0eefb879abf931238c40,NYPD Traffic Enforcement Office,Q12,Government offices,Fix details,,Name formatting,fix details
+facdb:5a8b18a8c1fd9dcb5c064e6864fb0c47,Bernard M. Fineson Developmental Disabilities Services Office,Q13,Disability and access,Fix details,,Name formatting,fix details
+facdb:50a5253205a66bb0bed546f26c5118a8,FDNY Engine 251,Q13,Emergency services,Fix details,,Name formatting,fix details
+facdb:3e095255b0eba606d312cc63e1d5e23e,FDNY Engine 304/LADDER 162,Q13,Emergency services,Fix details,,Name formatting,fix details
+facdb:72cb4da04161de139aec1124b58f2067,FDNY Engine 311/LADDER 158,Q13,Emergency services,Fix details,,Name formatting,fix details
+facdb:ef617b0b230e66841b447c78a92e39d1,FDNY Engine 314,Q13,Emergency services,Fix details,,Name formatting,fix details
+franc:redfern-cornerstone-community-center-ccny,Redfern Cornerstone Community Center - CCNY,Q14,Children and youth,Fix details,,Phone number moved from description to right column,fix details
+franc:ohel-regional-family-center,Ohel Regional Family Center,Q14,Disability and access,Fix details,,Updated description,fix details
+franc:engine-265-ladder-121-battalion-47-fdny-ems-station-47,"FDNY Engine 265, Ladder 121 & Battalion 47 FDNY EMS Station 47",Q14,Emergency services,Fix details,,Name formatting,fix details
+facdb:5d89184898037ec800428bb1f00309ef,FDNY Engine 266,Q14,Emergency services,Fix details,,Name formatting,fix details
+facdb:7dd0ef3322121dcb14d7a8d097a1c846,FDNY Engine 268/LADDER 137,Q14,Emergency services,Fix details,,Name formatting,fix details
+franc:ccbq-food-pantry-service,CCBQ Food Pantry Service,Q14,Food assistance,Fix details,,Description removed (long form link),fix details
+facdb:5f10c7e63276062c2f8bb48fa78a9c05,Hammel NYCHA Offices,Q14,Government offices,Fix details,,Name formatting,fix details
+franc:new-york-city-police-department-101st-precinct,NYPD - 101st Precinct,Q14,Government offices,Fix details,,Name formatting,fix details
+facdb:1c251385f792e108d332ecd095edc1a4,Community Board 14 Offices,Q14,Government offices,Fix details,,Name formatting,fix details
+facdb:63417eecf572b8a1b64032a508986afc,FDNY Prop Eng 268/LAD 137/TRAINING,Q14,Government offices,Fix details,,Name formatting,fix details
+facdb:6c8b271fbd7bdcc0a5c8b27eef0b2212,Rockaway Job Center,Q14,Government offices,Fix details,,Name formatting,fix details
+franc:advantagecare-rockaway-covid-testing,AdvantageCare - Rockaway COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,fix details
+franc:nyc-health-hospitals-beach-39th-covid-testing,NYC Health + Hospitals/Beach 39th COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,fix details
+franc:rockaway-testing-center-covid-clinic,Rockaway Testing Center - COVID Clinic,Q14,Health care,Fix details,,Phone number moved from description to column,fix details
+franc:the-addabbo-family-health-center-covid-testing,The Addabbo Family Health Center COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,fix details
+franc:beach-41st-st-cornerstone-community-center-ccny,Beach 41st St. Cornerstone Community Center -CCNY,Q14,Libraries and community,Fix details,,Address and phone number moved from description,fix details
+facdb:0579524cbabc91778db19d615b25016f,T. Jackson Senior Center,Q12,Government offices,Remove,,"FLAG: address updated, name formatting changed, category changed",edited address (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:jccrp,Jewish Community Council of the Rockaway Peninsula,Q14,Benefits and legal help,Change category,Libraries and community,Name formatting and category changed,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:queens-defenders-outreach-center,Queens Defenders Outreach Center,Q14,Benefits and legal help,Change category,Food assistance,Emphasize key service,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:rock-safe-streets-sheltering-arms,Rock Safe Streets - Sheltering Arms,Q14,Benefits and legal help,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:redfern-cornerstone-community-center-ccny,Redfern Cornerstone Community Center - CCNY,Q14,Children and youth,Fix details,,Phone number moved from description to right column,"edited phone, description (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:ohel-regional-family-center,Ohel Regional Family Center,Q14,Disability and access,Fix details,,Updated description,edited description (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:beach-25-st,Beach 25 St,Q14,Emergency services,Remove,,Not related,edited description (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:engine-265-ladder-121-battalion-47-fdny-ems-station-47,"FDNY Engine 265, Ladder 121 & Battalion 47 FDNY EMS Station 47",Q14,Emergency services,Fix details,,Name formatting,edited description (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:fdny-engine-264-engine-328-ladder-134,FDNY Engine 264/Engine 328/Ladder 134,Q14,Emergency services,,,,edited description (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:battalion-pentecostal-food-distribution-center,Battalion Pentecostal Food Distribution Center,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:bethel-ame-church,Bethel AME Church,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:ccbq-food-pantry-service,CCBQ Food Pantry Service,Q14,Food assistance,Fix details,,Description removed (long form link),edited description (or resources.csv changed since the sheet) - not applied; make the change by hand
+franc:catholic-charities,Catholic Charities,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:first-baptist-church,First Baptist Church,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:first-church-of-god,First Church of God,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:first-presbyterian-russell-sage-memorial-church,First Presbyterian Russell Sage Memorial Church,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:full-gospel-tabernacle,Full Gospel Tabernacle,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:jesus-is-justice,Jesus is Justice,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:queens-defenders-pop-up-food-pantry,Queens Defenders Pop-Up Food Pantry,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:saint-camillus-rc-church,Saint Camillus RC Church,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:saint-mary-star-of-the-sea,Saint Mary Star of the Sea,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:saint-rose-of-lima,Saint Rose of Lima,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:solid-rock-sda-church,Solid Rock SDA Church,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:the-campaign-against-hunger-at-world-harvest-deliverance-cen,The Campaign Against Hunger At World Harvest Deliverance Center,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:united-methodist-center,United Methodist Center ,Q14,Food assistance,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:nys-senator-james-sanders-jr,"NYS Senator James Sanders, Jr.",Q14,Government offices,,,,"edited address, phone, description (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:acqc,Acqc,Q14,Health care,Remove,,Duplicate,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:advantagecare-rockaway-covid-testing,AdvantageCare - Rockaway COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,"edited phone, description (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:nyc-health-hospitals-beach-39th-covid-testing,NYC Health + Hospitals/Beach 39th COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,"edited phone, description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:nyc-health-hospitals-sorrentino-recreation-center,NYC Health + Hospitals/Sorrentino Recreation Center,Q14,Health care,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:rockaway-testing-center-covid-clinic,Rockaway Testing Center - COVID Clinic,Q14,Health care,Fix details,,Phone number moved from description to column,"edited phone, description (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:the-addabbo-family-health-center-covid-testing,The Addabbo Family Health Center COVID Testing,Q14,Health care,Fix details,,Phone number moved from description to column,"edited phone, description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:bay-towers-team-association,Bay Towers Team Association,Q14,Housing and shelter,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:beach-41st-st-cornerstone-community-center-ccny,Beach 41st St. Cornerstone Community Center -CCNY,Q14,Libraries and community,Fix details,,Address and phone number moved from description,"edited address, phone, description (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:ccbq-catholic-charities-oceanbay,CCBQ - Catholic Charities @ OceanBay,Q14,Libraries and community,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
+franc:rockaway-initiative-for-sustainability-environment,Rockaway Initiative for Sustainability & Environment,Q14,Libraries and community,,,,"edited description, hours_url (or resources.csv changed since the sheet) - not applied; make the change by hand"
