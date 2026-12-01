@@ -400,7 +400,12 @@ read_franc <- function(path) {
 
 CANONICAL_COLUMNS <- c(
   "resource_id", "source", "source_id", "provenance", "verified_on",
-  "name", "operator", "canonical_category", "subcategory",
+  "name",
+  # The name as the source publishes it. A person corrects `name` and leaves
+  # this alone, so the seed can tell an upstream rename from a hand one. Blank
+  # on manual rows, which have no source.
+  "source_name",
+  "operator", "canonical_category", "subcategory",
   "address", "lon", "lat", "geocode_boro", "geocode_match",
   "in_queens", "serves_queens", "is_coad_member",
   "mission", "contact", "contact_name", "email", "phone", "website", "social",
@@ -589,6 +594,7 @@ build_resource_candidates <- function(facdb, qnpd, qnpd_geo, franc, cx,
       removed_reason = NA_character_
     ) |>
     mutate(across(where(is.character), trim)) |>
+    mutate(source_name = name) |>
     select(any_of(CANONICAL_COLUMNS)) |>
     arrange(source, resource_id)
 }
@@ -615,6 +621,10 @@ validate_canonical_resources <- function(res, cx) {
   }
 
   assert_no_na(res, c("resource_id", "source", "name", "canonical_category"))
+
+  # The seed compares source_name with the upstream name. A scraped row
+  # without one would be reported as renamed upstream on every run.
+  assert_no_na(dplyr::filter(res, source != "manual"), "source_name")
 
   # Permalinks and every hand correction key off this. A collision silently
   # merges two organisations into one page.

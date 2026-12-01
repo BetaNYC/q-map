@@ -31,8 +31,10 @@
 #   a renamed row    name = what the reviewer typed in the name cell
 # Each is a single cell with an unambiguous new value. A "Fix details" note
 # is free text describing a correction, so a person makes it. Edits typed
-# straight into address, phone, website or operator are not applied either,
-# but they are listed in handwork.csv rather than lost.
+# straight into address, phone, website, operator, description or hours_url
+# are not applied either, but they are listed in handwork.csv rather than lost.
+# description and hours_url are not columns of resources.csv, so edits to them
+# are spotted against the sheet as sent, data/review/sme_review/review.csv.
 #
 # A rename is spotted against `original_name`, the hidden column holding the
 # name as sent - not against resources.csv, which may have changed since. If
@@ -166,6 +168,10 @@ review <- review |>
     drifted ~ "handwork: category changed since the sheet was made",
     decision == "Remove" ~ "apply",
     decision == "Change category" & new_slug == cur_category ~ "keep",
+    # FacDB rows have no contact details, so they are limited to FACDB_CATEGORIES.
+    decision == "Change category" & startsWith(resource_id, "facdb:") &
+      !new_slug %in% FACDB_CATEGORIES ~
+      "handwork: FacDB row moved outside its categories - remove it, or replace it with a manual row",
     decision == "Change category" ~ "apply",
     decision == "Fix details" ~ "handwork: fix details",
     decision == "Unsure" ~ "handwork: reviewer unsure",
@@ -198,11 +204,22 @@ review <- review |>
 # made shows up here too; either way a person should look.
 detail_cols <- c("operator", "address", "phone", "website")
 detail_cols <- intersect(detail_cols, names(review))
+
+# description is a shortened `mission` and hours_url comes from the source
+# feed. Neither is a column of resources.csv, so both are compared with the
+# sheet as sent.
+sent_cols <- intersect(c("description", "hours_url"), names(review))
+sent <- read_tab(file.path(OUT_DIR, "review.csv")) |>
+  select(resource_id, all_of(setNames(sent_cols, paste0("sent_", sent_cols))))
+review <- review |> left_join(sent, by = "resource_id")
+
 edited_details <- vapply(seq_len(nrow(review)), function(i) {
-  if (is_qpl[i] || is_removed[i]) return("")
-  hit <- detail_cols[vapply(detail_cols, function(f)
-    squish(review[[f]][i]) != squish(review[[paste0("cur_", f)]][i]), logical(1))]
-  paste(hit, collapse = ", ")
+  # An edit on a row this run removes is moot, as a rename on one is.
+  if (is_qpl[i] || is_removed[i] || review$decision[i] == "Remove") return("")
+  differs <- function(cols, prefix) cols[vapply(cols, function(f)
+    squish(review[[f]][i]) != squish(review[[paste0(prefix, f)]][i]), logical(1))]
+  paste(c(differs(detail_cols, "cur_"), differs(sent_cols, "sent_")),
+        collapse = ", ")
 }, character(1))
 
 to_apply <- review |> filter(route == "apply")
@@ -229,8 +246,8 @@ handwork <- bind_rows(
     hand_cols(sub("^handwork: ", "",
                   review$name_route[startsWith(review$name_route, "handwork")])),
   review[nzchar(edited_details), ] |>
-    hand_cols(paste0("differs from resources.csv in ",
-                     edited_details[nzchar(edited_details)],
+    hand_cols(paste0("edited ", edited_details[nzchar(edited_details)],
+                     " (or resources.csv changed since the sheet)",
                      " - not applied; make the change by hand"))
 )
 

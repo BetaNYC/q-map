@@ -126,7 +126,12 @@ if (!file.exists(CANONICAL) || force) {
   # re-proposes undoing the last one. canonical_category is deliberately NOT in
   # this list - recategorising is exactly the hand edit the loop exists to
   # protect, and reporting it would ask the reviewer to undo their own work.
-  source_fields <- c("name", "subcategory", "address", "lon", "lat", "capacity")
+  # The same holds for renames, so the upstream name is compared with
+  # source_name, which a hand rename leaves alone, and never with name. When
+  # merging an upstream rename, update source_name. Change name only if the
+  # new upstream spelling is better than the one shown, since name may be a
+  # correction of the source's casing or wording.
+  source_fields <- c("source_name", "subcategory", "address", "lon", "lat", "capacity")
 
   joined <- inner_join(
     select(cand_chr, resource_id, all_of(source_fields)),
