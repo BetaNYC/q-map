@@ -214,7 +214,8 @@ sent <- read_tab(file.path(OUT_DIR, "review.csv")) |>
 review <- review |> left_join(sent, by = "resource_id")
 
 edited_details <- vapply(seq_len(nrow(review)), function(i) {
-  if (is_qpl[i] || is_removed[i]) return("")
+  # An edit on a row this run removes is moot, as a rename on one is.
+  if (is_qpl[i] || is_removed[i] || review$decision[i] == "Remove") return("")
   differs <- function(cols, prefix) cols[vapply(cols, function(f)
     squish(review[[f]][i]) != squish(review[[paste0(prefix, f)]][i]), logical(1))]
   paste(c(differs(detail_cols, "cur_"), differs(sent_cols, "sent_")),
