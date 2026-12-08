@@ -2,7 +2,7 @@ import * as maplibregl from 'maplibre-gl';
 // `?worker&url`: Vite bundles the worker entry — including its import of
 // ./maplibre-gl-shared.mjs — into one file of its own and hands back that
 // file's URL. It is emitted with a hashed name under _app/immutable, so the
-// /q-map/ base path is already applied.
+// base path is already applied.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 
 let configured = false;

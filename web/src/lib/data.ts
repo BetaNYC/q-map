@@ -6,10 +6,10 @@ import { base } from '$app/paths';
  * WORKED EXAMPLE — this is the pattern every data read in the app follows.
  * Nothing else should build a data URL by hand.
  *
- *   dataUrl('districts.json')            -> /q-map/data/districts.json
- *   dataUrl('districts/q14.json')        -> /q-map/data/districts/q14.json
+ *   dataUrl('districts.json')            -> /data/districts.json
+ *   dataUrl('districts/q14.json')        -> /data/districts/q14.json
  *   dataUrl('layers/resources/q14.geojson')
- *                                        -> /q-map/data/layers/resources/q14.geojson
+ *                                        -> /data/layers/resources/q14.geojson
  *
  * Three things it is buying:
  *
@@ -20,8 +20,8 @@ import { base } from '$app/paths';
  *
  * 2. ABSOLUTE, NOT RELATIVE. SvelteKit emits its own asset hrefs relative to
  *    each page, which is correct for assets it manages. A hand-written
- *    './data/…' is not managed, and would resolve differently on /q-map/q14/
- *    than on /q-map/q14/resource/qnpd/her-care-inc/. `${base}/…` cannot drift
+ *    './data/…' is not managed, and would resolve differently on /q14/
+ *    than on /q14/resource/qnpd/her-care-inc/. `${base}/…` cannot drift
  *    with route depth.
  *
  * 3. CACHE BUSTING IN ONE PLACE. The pipeline overwrites data/processed/ at

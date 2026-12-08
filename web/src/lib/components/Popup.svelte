@@ -117,7 +117,7 @@
              rather than a string that could belong to any of 248 links. -->
         <!-- detailPath() returns a site-relative path; `base` is applied here, the
              same as every other link in the app. Without it this resolves to the
-             origin root and 404s under /q-map/. -->
+             origin root and 404s on a build served under a subpath. -->
         <a class="detail" href="{base}{href}">
           <span aria-hidden="true">{detailLinkText(resource)}</span>
           <span class="visually-hidden">{detailLinkText(resource)}, {resource.name}</span>

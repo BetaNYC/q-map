@@ -3,7 +3,7 @@
   import About from './About.svelte';
 
   /**
-   * "Queens Resource Map" on every page. Figma: `SiteHeader`, node 229:956.
+   * "Q-Map" on every page. Figma: `SiteHeader`, node 229:956.
    *
    * Full width on phones; the top of the 390px sidebar on desktop, so the
    * docked map keeps its full height (it lives in the root layout's first
@@ -28,9 +28,9 @@
 
 <header class="site">
   {#if isHome}
-    <h1 class="name">Queens Resource Map</h1>
+    <h1 class="name">Q-Map</h1>
   {:else}
-    <a class="name" href="{base}/">Queens Resource Map</a>
+    <a class="name" href="{base}/">Q-Map</a>
   {/if}
   <About />
 </header>
