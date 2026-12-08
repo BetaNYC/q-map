@@ -15,18 +15,16 @@ export default {
     adapter: adapter(),
 
     paths: {
-      // GitHub Pages project site: https://betanyc.github.io/q-map/ — so every
-      // URL sits under /q-map/. Set once, here; never hardcoded in a component.
-      //
-      // Read from the environment so a future custom domain is a one-line
-      // change (BASE_PATH='') rather than a find-and-replace. Unused today —
-      // no custom domain is planned.
+      // Served from the root of the custom domain https://qmap.nyc/, so the
+      // base is empty. Set once, here. Components still prefix every URL with
+      // `base` so that a build for a subpath (BASE_PATH='/q-map' for
+      // https://betanyc.github.io/q-map/) needs no other change.
       //
       // NOTE this is deliberately NOT d26's `base: './'`. d26 is a single HTML
       // file at the root, where a relative data path has exactly one meaning.
       // q-map has 389 HTML files at four depths, and './data/x.json' resolves
-      // differently on /q-map/q14/ than on /q-map/q14/resource/qnpd/her-care-inc/.
-      base: process.env.BASE_PATH ?? '/q-map'
+      // differently on /q14/ than on /q14/resource/qnpd/her-care-inc/.
+      base: process.env.BASE_PATH ?? ''
     },
 
     prerender: {

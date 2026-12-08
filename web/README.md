@@ -1,7 +1,7 @@
-# web — the Queens Resource Map frontend
+# web — the Q-Map frontend
 
 Svelte 5 + MapLibre GL JS, prerendered to static HTML, deployed to GitHub Pages
-at `https://betanyc.github.io/q-map/`.
+at `https://qmap.nyc/` (custom domain, set in the repo's Settings → Pages).
 
 `Q-MAP-frontend-handoff.md` is the brief; `DATA_CONTRACT.md` is the data
 contract. This file covers only the one thing neither of them decides: how
@@ -12,11 +12,12 @@ contract. This file covers only the one thing neither of them decides: how
 ```bash
 cd web
 npm install
-npm run dev        # http://localhost:5173/q-map/
+npm run dev        # http://localhost:5173/
 ```
 
-The dev server serves at `/q-map/`, not `/`. That is deliberate — the base path
-is exercised from the first minute rather than discovered at deploy.
+The site is served from the domain root, so the base path is empty. To check
+that every link still carries `base`, build and preview under a subpath:
+`BASE_PATH=/q-map npm run build && BASE_PATH=/q-map npm run preview`.
 
 | Script | Does |
 |---|---|
@@ -102,7 +103,7 @@ rejection is written, and none is needed.
 | unknown `?resource=` id | map opens, no popup, no error |
 
 `svelte.config.js` sets
-`paths.base` to `/q-map` (GitHub Pages project site) and adapter-static runs in
+`paths.base` to `''` (served at the root of `qmap.nyc`) and adapter-static runs in
 its default `strict` mode, so a route that cannot be prerendered fails the build
 instead of quietly becoming a production 404.
 
@@ -257,8 +258,8 @@ same two files declared at 400/600 under the family name `AUTHENTIC Sans`; not
 inherited, because it makes the design's stated weight and the CSS disagree.)
 
 **The files live in `src/fonts/`, not `static/fonts/`.** A `url('/fonts/…')`
-under `static/` is root-relative to the *origin* and would 404 under `/q-map/`,
-and hardcoding `/q-map/fonts/…` would duplicate a base path `svelte.config.js`
+under `static/` is root-relative to the *origin* and would 404 on any build served under a
+subpath, and hardcoding the base into the URL would duplicate a base path `svelte.config.js`
 owns. From `src/`, Vite resolves the reference itself, emits the file to
 `_app/immutable/assets/` with a content hash, and writes a stylesheet-relative
 URL that is correct at any route depth and any base path. It also earns a
@@ -1113,7 +1114,7 @@ degrades around rather than depends on:
 
 Two components, both from Figma (2026-10-07):
 
-- **`SiteHeader`** — "Queens Resource Map" on every page, from the root
+- **`SiteHeader`** — "Q-Map" on every page, from the root
   layout. Full width on a phone, the top of the sidebar on desktop. The h1 on
   the entry page (which has no page header); a link home everywhere else.
   44px tall (`--site-header-height`), which the phone map page subtracts from

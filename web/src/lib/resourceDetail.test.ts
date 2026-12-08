@@ -50,11 +50,11 @@ describe('groupsFor on real records', () => {
   });
 
   it('a FRANC record with only a mission: About alone', () => {
-    expect(groupsFor(record('q14', 'franc:acqc')).map((g) => g.title)).toEqual(['About']);
+    expect(groupsFor(record('q14', 'franc:acqc-aids-center-of-queens-county')).map((g) => g.title)).toEqual(['About']);
   });
 
   it('a FRANC record with nothing: no groups', () => {
-    expect(groupsFor(record('q14', 'franc:101st-precinct'))).toEqual([]);
+    expect(groupsFor(record('q14', 'franc:nypd-100th-precinct'))).toEqual([]);
   });
 
   // Built, not read: committed data has no qpl rows until the pipeline's first
@@ -86,19 +86,19 @@ describe('groupsFor on real records', () => {
 describe('listingNote', () => {
   it('asks people to call only when there is a number', () => {
     expect(listingNote(record('q01', 'qnpd:ansob-center-for-refugees--1'))).toBe('From the Queens Nonprofit Directory. Call to confirm details.');
-    expect(listingNote(record('q14', 'franc:acqc'))).toBe('From the FRANC resource map.');
+    expect(listingNote(record('q14', 'franc:acqc-aids-center-of-queens-county'))).toBe('From the FRANC resource map.');
   });
 
   it('credits a hand-added record to the team, not to a scraped source', () => {
-    const base = record('q14', 'franc:acqc');
-    expect(listingNote({ ...base, source: 'manual', phone: undefined })).toBe('From the Queens Resource Map team.');
+    const base = record('q14', 'franc:acqc-aids-center-of-queens-county');
+    expect(listingNote({ ...base, source: 'manual', phone: undefined })).toBe('From the Q-Map team.');
     expect(listingNote({ ...base, source: 'manual', phone: '718-555-0100' })).toBe(
-      'From the Queens Resource Map team. Call to confirm details.'
+      'From the Q-Map team. Call to confirm details.'
     );
   });
 
   it('credits a Cool Options site to NYC Emergency Management', () => {
-    const base = record('q14', 'franc:acqc');
+    const base = record('q14', 'franc:acqc-aids-center-of-queens-county');
     expect(listingNote({ ...base, source: 'cool', phone: undefined })).toBe('From NYC Emergency Management.');
   });
 });

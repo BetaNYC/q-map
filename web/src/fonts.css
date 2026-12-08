@@ -20,8 +20,8 @@
  * them. Two reasons, and the first is a bug avoided rather than a nicety:
  *
  *   A url('/fonts/…') in static/ is root-relative to the ORIGIN, so it
- *   resolves to betanyc.github.io/fonts/… and 404s — the site is at /q-map/.
- *   Writing '/q-map/fonts/…' instead would hardcode a base path that
+ *   ignores the base path and 404s on any build served under a subpath.
+ *   Writing the base into the URL instead would hardcode a value that
  *   svelte.config.js owns. Vite emits the correct base-prefixed URL itself.
  *
  *   A fingerprinted file under _app/immutable/ is served with a far-future
